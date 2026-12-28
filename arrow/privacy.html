@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Arrow Strike: Brain Challenge</title>
+  <meta name="description" content="Official Privacy Policy for Arrow Strike: Brain Challenge (com.arrowstrike3d.game), an offline 3D archery and brain challenge game for Android." />
+  <meta property="og:title" content="Privacy Policy — Arrow Strike: Brain Challenge" />
+  <meta property="og:description" content="Learn how Arrow Strike: Brain Challenge protects your privacy. Offline-first gameplay with local-only storage." />
+  <meta property="og:image" content="https://app.ghotimarket.com/arrow/logo.png" />
+  <link rel="icon" type="image/png" href="https://app.ghotimarket.com/arrow/logo.png" />
+  <style>
+    :root {
+      --bg-primary: #0a0c12;
+      --bg-secondary: #111520;
+      --bg-card: #151a27;
+      --bg-card-hover: #1a2132;
+      --border-subtle: rgba(255, 255, 255, 0.08);
+      --border-accent: rgba(245, 158, 11, 0.28);
+      --text-primary: #f3f4f6;
+      --text-secondary: #c4cad6;
+      --text-muted: #8b95a8;
+      --accent-orange: #f97316;
+      --accent-gold: #f59e0b;
+      --accent-gold-light: #fbbf24;
+      --accent-gradient: linear-gradient(135deg, #f97316 0%, #f59e0b 60%, #fbbf24 100%);
+      --badge-bg: rgba(249, 115, 22, 0.12);
+      --verify-bg: rgba(245, 158, 11, 0.08);
+      --verify-border: rgba(245, 158, 11, 0.35);
+      --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.45);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --radius-sm: 8px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 28px;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-primary);
+      background-image:
+        radial-gradient(ellipse 80% 50% at 50% -10%, rgba(249, 115, 22, 0.18), transparent 65%),
+        radial-gradient(ellipse 60% 40% at 90% 10%, rgba(245, 158, 11, 0.10), transparent 60%);
+      color: var(--text-primary);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--accent-gold-light);
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    a:hover {
+      color: var(--accent-orange);
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Hero Header */
+    .hero {
+      padding: 56px 0 40px;
+      border-bottom: 1px solid var(--border-subtle);
+      position: relative;
+    }
+
+    .hero-inner {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      gap: 20px;
+    }
+
+    .logo-wrap {
+      width: 104px;
+      height: 104px;
+      border-radius: 24px;
+      padding: 3px;
+      background: var(--accent-gradient);
+      box-shadow: 0 12px 36px rgba(249, 115, 22, 0.28);
+      flex-shrink: 0;
+    }
+
+    .logo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 21px;
+      display: block;
+      background-color: var(--bg-secondary);
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-gold-light);
+      background: var(--badge-bg);
+      border: 1px solid var(--border-accent);
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent-orange);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 4.2vw, 3rem);
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      background: linear-gradient(180deg, #ffffff 0%, #fde68a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-subtitle {
+      margin: 0;
+      max-width: 660px;
+      font-size: 1.08rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+    }
+
+    .meta-pill strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    /* Quick Highlights */
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin: 32px 0 12px;
+    }
+
+    .highlight-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .highlight-card:hover {
+      border-color: var(--border-accent);
+      transform: translateY(-2px);
+    }
+
+    .highlight-icon {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--badge-bg);
+      color: var(--accent-gold-light);
+      font-size: 1.15rem;
+      margin-bottom: 12px;
+      border: 1px solid var(--border-accent);
+    }
+
+    .highlight-card h3 {
+      margin: 0 0 6px;
+      font-size: 0.98rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .highlight-card p {
+      margin: 0;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Main Content Layout */
+    .layout {
+      display: grid;
+      grid-template-columns: 280px 1fr;
+      gap: 36px;
+      padding: 36px 0 72px;
+      align-items: start;
+    }
+
+    /* Table of Contents */
+    .toc-wrapper {
+      position: sticky;
+      top: 24px;
+    }
+
+    .toc {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 22px 20px;
+      box-shadow: var(--shadow-lg);
+    }
+
+    .toc-title {
+      margin: 0 0 14px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent-gold-light);
+    }
+
+    .toc ol {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .toc li a {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      padding: 7px 10px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      line-height: 1.35;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+
+    .toc li a:hover {
+      background: rgba(249, 115, 22, 0.12);
+      color: var(--text-primary);
+      text-decoration: none;
+    }
+
+    .toc-num {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent-orange);
+      font-variant-numeric: tabular-nums;
+      min-width: 20px;
+    }
+
+    /* Policy Body */
+    .policy-content {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      min-width: 0;
+    }
+
+    .policy-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px 32px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.22);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: var(--accent-gradient);
+      color: #0b0d12;
+      font-size: 0.86rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    .policy-section h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: -0.01em;
+    }
+
+    .policy-section p {
+      margin: 0 0 14px;
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+    }
+
+    .policy-section p:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section ul {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      color: var(--text-secondary);
+    }
+
+    .policy-section ul:last-child {
+      margin-bottom: 0;
+    }
+
+    .policy-section li {
+      margin-bottom: 8px;
+      font-size: 0.96rem;
+    }
+
+    .policy-section li strong {
+      color: var(--text-primary);
+    }
+
+    .verify-box {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--verify-bg);
+      border: 1px solid var(--verify-border);
+      font-size: 0.9rem;
+      color: #fde68a;
+      line-height: 1.55;
+    }
+
+    .verify-box strong {
+      color: var(--accent-gold-light);
+    }
+
+    .contact-card {
+      margin-top: 14px;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--bg-secondary);
+      border: 1px solid var(--border-subtle);
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 0.76rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+    }
+
+    .contact-item strong {
+      color: var(--text-primary);
+      font-size: 0.95rem;
+      word-break: break-word;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 36px 0 48px;
+      background: rgba(17, 21, 32, 0.7);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-brand img {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      border: 1px solid var(--border-accent);
+    }
+
+    .footer-brand-name {
+      font-weight: 700;
+      color: var(--text-primary);
+      font-size: 0.98rem;
+    }
+
+    .footer-brand-sub {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .footer-meta {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      text-align: right;
+    }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .highlights {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .layout {
+        grid-template-columns: 1fr;
+        gap: 24px;
+      }
+
+      .toc-wrapper {
+        position: static;
+      }
+
+      .toc ol {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 4px 12px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 40px 0 28px;
+      }
+
+      .highlights {
+        grid-template-columns: 1fr;
+      }
+
+      .toc ol {
+        grid-template-columns: 1fr;
+      }
+
+      .policy-section {
+        padding: 22px 20px;
+      }
+
+      .footer-inner {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .footer-meta {
+        text-align: left;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        color: #111827;
+      }
+      .policy-section, .toc, .highlight-card, .meta-pill, .contact-card {
+        background: #ffffff;
+        border: 1px solid #d1d5db;
+        box-shadow: none;
+        color: #111827;
+      }
+      h1 {
+        -webkit-text-fill-color: #111827;
+        color: #111827;
+      }
+      .toc-wrapper {
+        position: static;
+      }
+      .policy-section p, .policy-section li, .hero-subtitle {
+        color: #374151;
+      }
+      .verify-box {
+        background: #fffbeb;
+        color: #78350f;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="hero-inner">
+        <div class="logo-wrap">
+          <img src="https://app.ghotimarket.com/arrow/logo.png" alt="Arrow Strike: Brain Challenge App Logo" />
+        </div>
+        <div class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          Privacy Policy
+        </div>
+        <h1>Arrow Strike: Brain Challenge</h1>
+        <p class="hero-subtitle">
+          Clear, transparent information about how our offline 3D archery and brain challenge game handles your privacy and device data.
+        </p>
+        <div class="meta-grid">
+          <div class="meta-pill"><strong>Package:</strong> com.arrowstrike3d.game</div>
+          <div class="meta-pill"><strong>Platform:</strong> Android</div>
+          <div class="meta-pill"><strong>Publisher:</strong> Arrow Strike</div>
+          <div class="meta-pill"><strong>Last Updated:</strong> December 28, 2026</div>
+        </div>
+      </div>
+
+      <section class="highlights" aria-label="Privacy Summary Highlights">
+        <div class="highlight-card">
+          <div class="highlight-icon" aria-hidden="true">&#9673;</div>
+          <h3>100% Offline Gameplay</h3>
+          <p>Play anytime without an internet connection, account, or cloud login.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon" aria-hidden="true">&#10003;</div>
+          <h3>No Personal Data Collected</h3>
+          <p>We do not ask for or collect your name, email, phone number, or identity details.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon" aria-hidden="true">&#9707;</div>
+          <h3>Local Device Storage</h3>
+          <p>Your game progress and preferences stay stored directly on your Android device.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon" aria-hidden="true">&#10022;</div>
+          <h3>No Ads or Tracking</h3>
+          <p>Built without advertising SDKs, analytics services, or tracking technologies.</p>
+        </div>
+      </section>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="layout">
+      <aside class="toc-wrapper" aria-label="Table of Contents">
+        <nav class="toc">
+          <p class="toc-title">Table of Contents</p>
+          <ol>
+            <li><a href="#section-1"><span class="toc-num">01</span><span>Introduction</span></a></li>
+            <li><a href="#section-2"><span class="toc-num">02</span><span>Information We Collect</span></a></li>
+            <li><a href="#section-3"><span class="toc-num">03</span><span>Personal Information</span></a></li>
+            <li><a href="#section-4"><span class="toc-num">04</span><span>Local Storage &amp; Game Progress</span></a></li>
+            <li><a href="#section-5"><span class="toc-num">05</span><span>Offline Functionality</span></a></li>
+            <li><a href="#section-6"><span class="toc-num">06</span><span>Data Sharing &amp; Third Parties</span></a></li>
+            <li><a href="#section-7"><span class="toc-num">07</span><span>Advertising &amp; Analytics</span></a></li>
+            <li><a href="#section-8"><span class="toc-num">08</span><span>Internet &amp; Network Access</span></a></li>
+            <li><a href="#section-9"><span class="toc-num">09</span><span>Children's Privacy</span></a></li>
+            <li><a href="#section-10"><span class="toc-num">10</span><span>Data Security</span></a></li>
+            <li><a href="#section-11"><span class="toc-num">11</span><span>Data Retention &amp; Deletion</span></a></li>
+            <li><a href="#section-12"><span class="toc-num">12</span><span>User Rights</span></a></li>
+            <li><a href="#section-13"><span class="toc-num">13</span><span>Changes to This Policy</span></a></li>
+            <li><a href="#section-14"><span class="toc-num">14</span><span>Contact Information</span></a></li>
+          </ol>
+        </nav>
+      </aside>
+
+      <div class="policy-content">
+        <section id="section-1" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">01</span>
+            <h2>Introduction</h2>
+          </div>
+          <p>
+            Welcome to <strong>Arrow Strike: Brain Challenge</strong> (Android package name: <code>com.arrowstrike3d.game</code>), published by <strong>Arrow Strike</strong>. Your privacy matters to us, and we designed this 3D archery and brain challenge game to be enjoyed directly on your device without collecting personal data.
+          </p>
+          <p>
+            This Privacy Policy explains in plain language what information the game handles, how locally stored game data works, and what choices you have as a player. By installing or playing Arrow Strike: Brain Challenge, you acknowledge the practices described in this policy.
+          </p>
+        </section>
+
+        <section id="section-2" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">02</span>
+            <h2>Information We Collect</h2>
+          </div>
+          <p>
+            Arrow Strike: Brain Challenge does <strong>not</strong> collect, transmit, store, or process user data on developer servers. We do not operate a server-side user database or backend system to receive gameplay data from your device.
+          </p>
+          <p>
+            The only data created by the game during normal use consists of local gameplay files—such as level progress, scores, unlocks, and in-game settings—which remain on your device unless your operating system's own backup features copy them according to your device settings.
+          </p>
+        </section>
+
+        <section id="section-3" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">03</span>
+            <h2>Personal Information</h2>
+          </div>
+          <p>
+            The game does not require account creation, registration, or sign-in. We do not ask for or collect personally identifiable information, including:
+          </p>
+          <ul>
+            <li>Your name or username</li>
+            <li>Email address or phone number</li>
+            <li>Physical address or precise location</li>
+            <li>Contacts, photos, or media files</li>
+            <li>Account passwords or login credentials</li>
+          </ul>
+        </section>
+
+        <section id="section-4" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">04</span>
+            <h2>Local Storage and Game Progress</h2>
+          </div>
+          <p>
+            All gameplay progress, scores, unlocked items, and user preferences (such as sound or visual settings) are stored locally in the app's private storage area on your Android device. This data is not sent to Arrow Strike or any external server controlled by us.
+          </p>
+          <div class="verify-box">
+            <strong>Developer Verification Note:</strong> Before publishing, please verify in your <code>AndroidManifest.xml</code> whether Android Auto Backup (<code>android:allowBackup</code>) is enabled or disabled. If enabled, Android OS and Google Play may automatically back up local game save data to a user's personal Google Drive account under Google's own privacy terms.
+          </div>
+        </section>
+
+        <section id="section-5" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">05</span>
+            <h2>Offline Functionality</h2>
+          </div>
+          <p>
+            Arrow Strike: Brain Challenge is built to function completely offline. An internet connection is not required to launch or play the game, and no cloud synchronization or user account is needed to save your progress.
+          </p>
+        </section>
+
+        <section id="section-6" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">06</span>
+            <h2>Data Sharing and Third Parties</h2>
+          </div>
+          <p>
+            We do not sell, rent, trade, or share users' personal information or gameplay data with third parties. The app does not use Firebase, cloud databases, or third-party data collection services.
+          </p>
+          <p>
+            Please note that if you download the app through the Google Play Store, Google may independently collect certain platform-level diagnostic or installation information under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a>. Arrow Strike does not control Google Play's platform-level data practices.
+          </p>
+        </section>
+
+        <section id="section-7" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">07</span>
+            <h2>Advertising and Analytics</h2>
+          </div>
+          <p>
+            Based on our privacy commitment for Arrow Strike: Brain Challenge, the app does <strong>not</strong> use:
+          </p>
+          <ul>
+            <li>Advertising services or advertising SDKs</li>
+            <li>Analytics services</li>
+            <li>Tracking technologies or cross-app identifiers</li>
+          </ul>
+          <div class="verify-box">
+            <strong>Developer Verification Note:</strong> Please confirm whether the compiled Android build (APK/AAB) includes any automatic crash reporting tools (such as Crashlytics, Sentry, or game-engine diagnostic plugins like Unity Diagnostics/Cloud Diagnostics). If any crash reporting tool is present or added later, update this section and your Google Play Data safety declaration before publishing.
+          </div>
+        </section>
+
+        <section id="section-8" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">08</span>
+            <h2>Internet Access and Network Communication</h2>
+          </div>
+          <p>
+            The game is designed to work without internet access and does not transmit gameplay progress or personal information to Arrow Strike or external servers.
+          </p>
+          <div class="verify-box">
+            <strong>Developer Verification Note:</strong> Please inspect the final release build's merged <code>AndroidManifest.xml</code> to confirm whether the <code>android.permission.INTERNET</code> or <code>ACCESS_NETWORK_STATE</code> permissions are present (some game engines or build templates include them automatically even when unused). Update this section if your final build declares any network permissions.
+          </div>
+        </section>
+
+        <section id="section-9" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">09</span>
+            <h2>Children's Privacy</h2>
+          </div>
+          <p>
+            Arrow Strike: Brain Challenge does not knowingly collect personal information from children or from any user. Because there is no account registration, no online chat, and no personal data collection within the game, players of all ages can play without submitting personal details to the developer.
+          </p>
+          <p>
+            If a parent or guardian believes a child has somehow provided personal information to us directly (for example, by emailing support), please contact us using the details in Section 14 so we can promptly review and delete that correspondence.
+          </p>
+          <div class="verify-box">
+            <strong>Developer Verification Note:</strong> Verify your target audience and age group selection in Google Play Console (including whether the app is enrolled in the Designed for Families program) to ensure your store listing matches your content rating.
+          </div>
+        </section>
+
+        <section id="section-10" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">10</span>
+            <h2>Data Security</h2>
+          </div>
+          <p>
+            Because your game progress and settings remain inside the app's local storage on your Android device and are not sent to developer servers, the security of that data primarily depends on the security of your device—such as your screen lock, operating system updates, and app permissions.
+          </p>
+          <p>
+            We do not transmit personal information over the internet or maintain a central server database that stores player records.
+          </p>
+        </section>
+
+        <section id="section-11" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">11</span>
+            <h2>Data Retention and Deletion</h2>
+          </div>
+          <p>
+            Arrow Strike does not retain your personal data or gameplay data on any external server. Local game progress and settings stay on your device only for as long as the app remains installed.
+          </p>
+          <p>
+            You can delete your locally stored game data at any time by:
+          </p>
+          <ul>
+            <li><strong>Clearing App Storage:</strong> Open Android <em>Settings &rarr; Apps &rarr; Arrow Strike: Brain Challenge &rarr; Storage &rarr; Clear Storage / Clear Data</em>.</li>
+            <li><strong>Uninstalling the App:</strong> Uninstalling Arrow Strike: Brain Challenge removes the app and may permanently delete all locally stored game progress and settings (unless backed up by your device's operating system settings).</li>
+          </ul>
+        </section>
+
+        <section id="section-12" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">12</span>
+            <h2>User Rights</h2>
+          </div>
+          <p>
+            Depending on where you live, you may have privacy rights regarding your personal information, such as the right to access, correct, delete, or restrict how your personal data is processed.
+          </p>
+          <p>
+            Because Arrow Strike: Brain Challenge does not collect, store, or transmit personal information to developer servers, we do not hold a profile or account record about you to access or modify. You retain direct control over your local game data through your Android device settings and by uninstalling the app.
+          </p>
+          <p>
+            If you have a question about privacy or have contacted us directly by email, you may contact us using Section 14 to ask about deleting your support messages.
+          </p>
+        </section>
+
+        <section id="section-13" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">13</span>
+            <h2>Changes to This Privacy Policy</h2>
+          </div>
+          <p>
+            We may update this Privacy Policy from time to time if the game's features, technical behavior, or applicable requirements change. Any updates will be published on this page with an updated <strong>Last Updated</strong> date at the top.
+          </p>
+          <p>
+            We encourage you to review this Privacy Policy periodically to stay informed about how your privacy is protected.
+          </p>
+        </section>
+
+        <section id="section-14" class="policy-section">
+          <div class="section-header">
+            <span class="section-badge">14</span>
+            <h2>Contact Information</h2>
+          </div>
+          <p>
+            If you have any questions, concerns, or requests regarding this Privacy Policy or Arrow Strike: Brain Challenge, please contact the developer using the information below:
+          </p>
+          <div class="contact-card">
+            <div class="contact-item">
+              <span>App Name</span>
+              <strong>Arrow Strike: Brain Challenge</strong>
+            </div>
+            <div class="contact-item">
+              <span>Package Name</span>
+              <strong>com.arrowstrike3d.game</strong>
+            </div>
+            <div class="contact-item">
+              <span>Developer / Publisher</span>
+              <strong>Arrow Strike</strong>
+            </div>
+            <div class="contact-item">
+              <span>Support Email</span>
+              <strong>[Developer Verification Required: Insert Contact Email]</strong>
+            </div>
+          </div>
+          <div class="verify-box">
+            <strong>Developer Verification Note:</strong> Google Play requires a valid, monitored contact email address in your Privacy Policy and store listing. Replace the placeholder above with your official support email (and add your main website URL if different from the logo URL) before publishing this page.
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="https://app.ghotimarket.com/arrow/logo.png" alt="Arrow Strike Logo" />
+          <div>
+            <div class="footer-brand-name">Arrow Strike: Brain Challenge</div>
+            <div class="footer-brand-sub">Published by Arrow Strike &bull; com.arrowstrike3d.game</div>
+          </div>
+        </div>
+        <div class="footer-meta">
+          Last Updated: December 28, 2026<br />
+          &copy; 2026 Arrow Strike. All rights reserved.
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
